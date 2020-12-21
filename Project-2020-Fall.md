@@ -6,4 +6,4 @@ This wiki was created as a part of documenting the development of TIEA4/TIETS19 
 During the project usability evaluation was performed on the student views of the old front end. Expert reviews were also conducted for both the student and teacher views. Some usability issues were reported in the findings which might be of use in further development of the new front end.
 
 ## Project poster
-[[files/WETO_UI_Poster.png]]
+[[files/WETO_UI_Poster2.png]]
